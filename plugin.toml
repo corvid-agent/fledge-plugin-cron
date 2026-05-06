@@ -1,0 +1,11 @@
+[plugin]
+name = "fledge-plugin-cron"
+version = "0.1.0"
+description = "Parse, explain, and validate cron expressions from the terminal"
+author = "corvid-agent"
+language = "swift"
+
+[[commands]]
+name = "cron"
+description = "Parse, explain, and validate cron expressions"
+binary = "bin/fledge-cron"
